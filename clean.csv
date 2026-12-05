@@ -1,2 +1,2 @@
 datetime_ist,date,hour,weekday,weekday_num,month,city,temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,wind_speed_10m,surface_pressure,weather,pm2_5,pm10,nitrogen_dioxide,sulphur_dioxide,ozone,carbon_monoxide,us_aqi,aqi_category
-2026-12-05 11:00:00,2026-12-05,11,Saturday,5,December,Ahmedabad,27.7,27.6,33,0.0,2.7,1010.2,Clear,44.9,45.5,15.6,15.3,125.0,594.0,125,Unhealthy for Sensitive
+2026-12-05 11:00:00,2026-12-05,11,Saturday,5,December,Ahmedabad,29.1,29.2,30,0.0,3.2,1009.6,Clear,43.8,44.5,7.0,15.4,162.0,482.0,124,Unhealthy for Sensitive

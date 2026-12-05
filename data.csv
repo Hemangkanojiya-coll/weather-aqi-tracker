@@ -1,0 +1,2 @@
+fetched_at,city,api_time,temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,wind_speed_10m,surface_pressure,weather_code,pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone,us_aqi
+2026-12-05T05:41:10Z,Ahmedabad,2026-12-05T11:00,27.7,33,27.6,0.0,2.7,1010.2,0,45.5,44.9,594.0,15.6,15.3,125.0,125

@@ -100,7 +100,10 @@ def main() -> None:
             row[v] = a.get(v)
         rows.append(row)
 
-    write_header = not DATA_FILE.exists() or DATA_FILE.stat().st_size == 0
+    write_header = (
+        not DATA_FILE.exists()
+        or not DATA_FILE.read_text(encoding="utf-8-sig").strip()
+    )
     with DATA_FILE.open("a", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)
         if write_header:

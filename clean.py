@@ -27,8 +27,8 @@ def aqi_category(v):
 
 
 def main() -> None:
-    df = pd.read_csv("data.csv")
-
+    df = pd.read_csv("data.csv", encoding="utf-8-sig")
+    df.columns = df.columns.str.strip()
     # UTC -> IST, round to the hour
     ts = pd.to_datetime(df["fetched_at"], utc=True).dt.tz_convert("Asia/Kolkata")
     df["datetime_ist"] = ts.dt.floor("h").dt.tz_localize(None)

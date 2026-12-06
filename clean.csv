@@ -1,35 +1,69 @@
 datetime_ist,date,hour,weekday,weekday_num,month,city,temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,wind_speed_10m,surface_pressure,weather,pm2_5,pm10,nitrogen_dioxide,sulphur_dioxide,ozone,carbon_monoxide,us_aqi,aqi_category
 2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Ahmedabad,29.2,29.9,42,0.0,9.0,1009.8,Clear,29.4,41.1,3.1,7.7,113.0,386.0,131,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Jamnagar,28.8,31.1,57,0.0,11.7,1014.1,Clear,27.1,53.7,4.7,12.0,104.0,225.0,134,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Gir Somnath,30.2,32.1,41,0.0,4.1,1014.7,Clear,39.7,43.0,2.8,10.5,118.0,267.0,143,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Gandhinagar,29.3,30.1,44,0.0,11.1,1007.1,Clear,30.3,37.7,3.5,11.3,121.0,320.0,140,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Devbhumi Dwarka,29.4,30.8,52,0.0,15.1,1011.3,Clear,26.7,56.0,2.1,4.9,105.0,207.0,126,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Dang,30.1,30.1,29,0.0,6.5,963.1,Clear,41.4,42.6,1.8,20.9,174.0,262.0,100,Moderate
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Dahod,28.0,27.6,32,0.0,7.3,981.1,Clear,32.4,39.3,1.5,8.4,135.0,263.0,127,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Botad,28.7,29.7,51,0.0,15.1,1005.8,Clear,31.7,38.5,1.4,7.0,113.0,261.0,142,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Valsad,30.4,29.9,34,0.0,13.6,1013.5,Clear,61.0,62.6,15.0,30.9,128.0,374.0,146,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Bhavnagar,27.3,28.5,49,0.0,8.8,1013.4,Clear,35.4,38.6,1.7,8.3,122.0,309.0,144,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Bharuch,27.9,28.6,44,0.0,9.6,1013.6,Clear,43.4,46.8,3.7,10.0,138.0,353.0,148,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Banaskantha,28.0,29.4,51,0.0,10.3,990.4,Clear,30.5,44.0,1.6,5.8,110.0,269.0,102,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Aravalli,27.7,28.4,40,0.0,5.6,999.5,Clear,29.6,36.6,1.5,7.7,120.0,288.0,129,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Anand,29.2,28.9,38,0.0,12.1,1011.0,Clear,34.1,39.1,7.4,19.3,128.0,333.0,151,Unhealthy
 2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Amreli,29.4,30.5,46,0.0,12.3,1001.9,Clear,34.6,39.5,2.2,9.2,115.0,287.0,146,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Junagadh,29.6,30.5,45,0.0,12.8,1006.5,Clear,28.5,34.6,1.9,8.7,112.0,278.0,141,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Anand,29.2,28.9,38,0.0,12.1,1011.0,Clear,34.1,39.1,7.4,19.3,128.0,333.0,151,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Aravalli,27.7,28.4,40,0.0,5.6,999.5,Clear,29.6,36.6,1.5,7.7,120.0,288.0,129,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Banaskantha,28.0,29.4,51,0.0,10.3,990.4,Clear,30.5,44.0,1.6,5.8,110.0,269.0,102,Unhealthy for Sensitive
 2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Kheda,29.5,29.2,37,0.0,12.0,1011.9,Clear,31.5,37.6,6.2,17.6,124.0,322.0,148,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Kutch,27.8,29.3,59,0.0,15.7,1004.6,Clear,27.6,63.8,1.3,4.0,98.0,181.0,98,Moderate
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Vadodara,29.0,29.1,36,0.0,8.2,1011.8,Clear,37.1,41.2,4.8,12.4,132.0,388.0,152,Unhealthy
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Tapi,30.0,30.6,36,0.0,8.3,1005.6,Clear,53.6,57.3,3.4,17.5,149.0,295.0,151,Unhealthy
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Surendranagar,28.2,30.0,57,0.0,13.8,1008.2,Clear,24.3,41.0,1.3,5.0,97.0,211.0,137,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Surat,30.1,29.7,34,0.0,12.2,1013.7,Clear,57.0,60.8,23.2,60.5,118.0,369.0,162,Unhealthy
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Sabarkantha,28.8,29.5,43,0.0,9.2,999.8,Clear,29.7,37.8,2.0,7.6,115.0,292.0,130,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Rajkot,28.3,29.9,53,0.0,11.6,1002.0,Clear,26.0,42.5,1.4,5.6,103.0,245.0,149,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Chhota Udepur,29.3,30.1,34,0.0,3.6,998.6,Clear,36.7,43.9,1.7,8.4,136.0,276.0,134,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Porbandar,30.6,32.2,47,0.0,13.7,1015.0,Clear,23.1,38.0,1.7,3.9,108.0,240.0,129,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Panchmahal,28.7,28.3,34,0.0,9.1,1001.2,Clear,35.0,39.8,2.3,9.2,127.0,287.0,138,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Navsari,29.3,29.8,40,0.0,11.1,1013.6,Clear,64.5,67.3,21.2,43.1,115.0,396.0,155,Unhealthy
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Narmada,29.5,29.4,35,0.0,9.5,1010.7,Clear,44.5,49.4,2.4,9.9,133.0,325.0,152,Unhealthy
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Morbi,28.8,30.4,53,0.0,12.8,1010.7,Clear,23.9,47.7,1.2,3.9,94.0,209.0,151,Unhealthy
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Mehsana,29.1,30.5,49,0.0,11.0,1006.5,Clear,30.0,43.5,2.3,6.5,110.0,282.0,118,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Mahisagar,28.4,28.4,34,0.0,6.2,1004.5,Clear,33.6,38.8,2.1,9.0,125.0,321.0,131,Unhealthy for Sensitive
-2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Patan,28.3,30.1,53,0.0,9.4,1006.9,Clear,27.6,43.5,1.8,6.5,97.0,273.0,99,Moderate
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Bhavnagar,27.3,28.5,49,0.0,8.8,1013.4,Clear,35.4,38.6,1.7,8.3,122.0,309.0,144,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Junagadh,29.6,30.5,45,0.0,12.8,1006.5,Clear,28.5,34.6,1.9,8.7,112.0,278.0,141,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Botad,28.7,29.7,51,0.0,15.1,1005.8,Clear,31.7,38.5,1.4,7.0,113.0,261.0,142,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Dahod,28.0,27.6,32,0.0,7.3,981.1,Clear,32.4,39.3,1.5,8.4,135.0,263.0,127,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Dang,30.1,30.1,29,0.0,6.5,963.1,Clear,41.4,42.6,1.8,20.9,174.0,262.0,100,Moderate
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Devbhumi Dwarka,29.4,30.8,52,0.0,15.1,1011.3,Clear,26.7,56.0,2.1,4.9,105.0,207.0,126,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Gandhinagar,29.3,30.1,44,0.0,11.1,1007.1,Clear,30.3,37.7,3.5,11.3,121.0,320.0,140,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Gir Somnath,30.2,32.1,41,0.0,4.1,1014.7,Clear,39.7,43.0,2.8,10.5,118.0,267.0,143,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Jamnagar,28.8,31.1,57,0.0,11.7,1014.1,Clear,27.1,53.7,4.7,12.0,104.0,225.0,134,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Bharuch,27.9,28.6,44,0.0,9.6,1013.6,Clear,43.4,46.8,3.7,10.0,138.0,353.0,148,Unhealthy for Sensitive
 2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Vav-Tharad,28.0,30.2,54,0.0,6.4,1011.2,Clear,26.5,43.8,1.5,6.5,87.0,202.0,95,Moderate
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Chhota Udepur,29.3,30.1,34,0.0,3.6,998.6,Clear,36.7,43.9,1.7,8.4,136.0,276.0,134,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Rajkot,28.3,29.9,53,0.0,11.6,1002.0,Clear,26.0,42.5,1.4,5.6,103.0,245.0,149,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Mehsana,29.1,30.5,49,0.0,11.0,1006.5,Clear,30.0,43.5,2.3,6.5,110.0,282.0,118,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Morbi,28.8,30.4,53,0.0,12.8,1010.7,Clear,23.9,47.7,1.2,3.9,94.0,209.0,151,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Narmada,29.5,29.4,35,0.0,9.5,1010.7,Clear,44.5,49.4,2.4,9.9,133.0,325.0,152,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Navsari,29.3,29.8,40,0.0,11.1,1013.6,Clear,64.5,67.3,21.2,43.1,115.0,396.0,155,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Kutch,27.8,29.3,59,0.0,15.7,1004.6,Clear,27.6,63.8,1.3,4.0,98.0,181.0,98,Moderate
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Patan,28.3,30.1,53,0.0,9.4,1006.9,Clear,27.6,43.5,1.8,6.5,97.0,273.0,99,Moderate
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Mahisagar,28.4,28.4,34,0.0,6.2,1004.5,Clear,33.6,38.8,2.1,9.0,125.0,321.0,131,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Panchmahal,28.7,28.3,34,0.0,9.1,1001.2,Clear,35.0,39.8,2.3,9.2,127.0,287.0,138,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Sabarkantha,28.8,29.5,43,0.0,9.2,999.8,Clear,29.7,37.8,2.0,7.6,115.0,292.0,130,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Surat,30.1,29.7,34,0.0,12.2,1013.7,Clear,57.0,60.8,23.2,60.5,118.0,369.0,162,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Surendranagar,28.2,30.0,57,0.0,13.8,1008.2,Clear,24.3,41.0,1.3,5.0,97.0,211.0,137,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Tapi,30.0,30.6,36,0.0,8.3,1005.6,Clear,53.6,57.3,3.4,17.5,149.0,295.0,151,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Vadodara,29.0,29.1,36,0.0,8.2,1011.8,Clear,37.1,41.2,4.8,12.4,132.0,388.0,152,Unhealthy
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Valsad,30.4,29.9,34,0.0,13.6,1013.5,Clear,61.0,62.6,15.0,30.9,128.0,374.0,146,Unhealthy for Sensitive
+2026-12-06 11:00:00,2026-12-06,11,Sunday,6,December,Porbandar,30.6,32.2,47,0.0,13.7,1015.0,Clear,23.1,38.0,1.7,3.9,108.0,240.0,129,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Valsad,27.8,27.5,43,0.0,10.9,1010.8,Clear,50.1,55.2,17.4,28.7,150.0,409.0,153,Unhealthy
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Ahmedabad,29.2,30.0,43,0.0,7.1,1006.9,Clear,32.6,45.5,13.3,6.5,84.0,333.0,123,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Amreli,27.3,30.3,60,0.0,1.6,998.8,Clear,29.8,38.2,8.1,6.3,88.0,322.0,143,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Anand,26.9,28.5,54,0.0,4.9,1008.0,Clear,37.5,46.8,17.7,15.4,105.0,613.0,150,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Aravalli,24.7,25.6,57,0.0,6.5,996.2,Clear,32.9,43.4,8.2,4.8,85.0,406.0,119,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Banaskantha,25.1,26.0,57,0.0,7.8,987.2,Clear,29.0,42.6,7.2,4.8,90.0,220.0,98,Moderate
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Gir Somnath,26.6,30.5,81,0.0,11.0,1011.5,Clear,32.2,38.9,3.0,5.6,129.0,271.0,139,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Bharuch,26.9,29.6,57,0.0,0.3,1010.6,Clear,35.3,42.1,11.7,6.5,127.0,452.0,144,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Botad,26.7,28.7,61,0.0,7.4,1002.9,Clear,27.3,35.6,4.2,4.2,94.0,248.0,135,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Dahod,24.2,24.0,47,0.0,5.9,978.4,Clear,25.3,31.8,4.5,6.2,102.0,284.0,128,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Dang,24.4,23.4,41,0.0,7.1,960.2,Clear,37.0,42.8,2.8,13.2,138.0,226.0,147,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Devbhumi Dwarka,25.9,28.4,71,0.0,10.1,1008.4,Clear,24.8,48.1,3.0,2.6,100.0,171.0,102,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Gandhinagar,27.1,28.0,50,0.0,7.1,1004.1,Clear,35.5,47.3,16.2,10.1,89.0,362.0,131,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Jamnagar,26.8,29.3,65,0.0,8.0,1011.0,Clear,27.6,52.2,8.3,10.8,106.0,203.0,114,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Junagadh,27.9,28.9,50,0.0,8.6,1003.4,Clear,23.9,33.6,4.5,4.9,93.0,251.0,134,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Chhota Udepur,26.3,25.5,43,0.0,10.3,995.9,Clear,26.0,33.1,6.7,5.6,99.0,256.0,132,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Rajkot,27.2,29.3,57,0.0,5.2,999.0,Clear,24.1,40.6,4.5,4.3,88.0,251.0,136,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Patan,25.6,27.2,58,0.0,5.8,1003.9,Clear,25.6,40.0,7.0,4.7,86.0,219.0,93,Moderate
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Bhavnagar,26.3,29.9,69,0.0,1.5,1010.2,Clear,30.6,38.4,6.1,5.0,96.0,420.0,138,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Mahisagar,26.3,27.9,51,0.0,0.9,1001.2,Clear,31.2,42.6,11.5,5.8,82.0,333.0,128,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Mehsana,26.7,27.5,52,0.0,8.5,1003.4,Clear,31.4,44.5,12.3,5.5,84.0,241.0,110,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Morbi,27.1,28.7,55,0.0,6.7,1007.7,Clear,25.7,48.1,6.1,3.3,77.0,236.0,138,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Narmada,26.8,26.9,45,0.0,7.8,1007.8,Clear,31.1,38.4,8.4,5.6,96.0,325.0,150,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Navsari,26.4,26.7,52,0.0,11.4,1010.8,Clear,46.8,53.1,21.1,33.0,132.0,348.0,158,Unhealthy
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Kheda,27.4,28.4,49,0.0,5.9,1008.9,Clear,35.9,46.0,17.8,14.1,95.0,504.0,140,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Panchmahal,25.8,26.9,51,0.0,3.2,998.4,Clear,29.3,38.5,9.0,5.9,87.0,317.0,139,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Porbandar,28.7,29.3,49,0.0,12.5,1011.9,Clear,24.3,48.4,3.7,0.9,96.0,196.0,106,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Sabarkantha,25.8,26.3,50,0.0,6.7,996.6,Clear,36.3,48.5,12.3,6.6,84.0,283.0,121,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Surat,27.8,28.6,46,0.0,6.0,1010.9,Clear,48.0,53.9,30.2,53.6,114.0,389.0,159,Unhealthy
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Surendranagar,26.4,28.3,60,0.0,6.1,1005.1,Clear,23.0,37.7,4.5,3.7,82.0,251.0,126,Unhealthy for Sensitive
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Tapi,26.4,26.3,48,0.0,10.5,1002.9,Clear,37.8,45.9,8.2,7.8,103.0,276.0,151,Unhealthy
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Kutch,26.9,27.8,54,0.0,9.4,1001.5,Clear,23.5,45.8,4.1,3.3,86.0,200.0,88,Moderate
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Vadodara,28.1,29.7,49,0.0,4.0,1008.8,Clear,34.1,43.3,17.5,8.8,91.0,609.0,152,Unhealthy
+2026-12-06 18:00:00,2026-12-06,18,Sunday,6,December,Vav-Tharad,25.8,27.3,57,0.0,4.8,1007.9,Clear,27.2,47.7,5.7,5.2,92.0,201.0,85,Moderate

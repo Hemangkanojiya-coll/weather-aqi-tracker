@@ -27,8 +27,17 @@ def aqi_category(v):
 
 
 def main() -> None:
-    df = pd.read_csv("data.csv", encoding="utf-8-sig")
-    df.columns = df.columns.str.strip()
+    # sep=None: comma / semicolon khud pehchane; utf-8-sig: hidden BOM hataye
+    df = pd.read_csv("data.csv", sep=None, engine="python", encoding="utf-8-sig")
+    df.columns = df.columns.str.strip().str.replace('"', "", regex=False)
+
+    if "fetched_at" not in df.columns:
+        raise SystemExit(
+            "ERROR: data.csv mein 'fetched_at' column nahi mila.\n"
+            f"Columns mile: {list(df.columns)}\n"
+            "Fix: data.csv delete karke workflow dobara chalao."
+        )
+
     # UTC -> IST, round to the hour
     ts = pd.to_datetime(df["fetched_at"], utc=True).dt.tz_convert("Asia/Kolkata")
     df["datetime_ist"] = ts.dt.floor("h").dt.tz_localize(None)

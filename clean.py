@@ -1,4 +1,6 @@
 """Clean data.csv -> clean.csv (hourly, IST, with category/hour/weekday columns)."""
+import io
+
 import pandas as pd
 
 WEATHER_CODES = {
@@ -27,16 +29,19 @@ def aqi_category(v):
 
 
 def main() -> None:
-    # sep=None: comma / semicolon khud pehchane; utf-8-sig: hidden BOM hataye
-    df = pd.read_csv("data.csv", sep=None, engine="python", encoding="utf-8-sig")
-    df.columns = df.columns.str.strip().str.replace('"', "", regex=False)
-
-    if "fetched_at" not in df.columns:
+    # Header line dhundo (shuru ki kharab / khali lines chhod do)
+    with open("data.csv", encoding="utf-8-sig") as f:
+        lines = f.read().splitlines()
+    start = next((i for i, l in enumerate(lines) if l.strip().startswith("fetched_at")), None)
+    if start is None:
         raise SystemExit(
-            "ERROR: data.csv mein 'fetched_at' column nahi mila.\n"
-            f"Columns mile: {list(df.columns)}\n"
+            "ERROR: data.csv mein header line (fetched_at,...) nahi mili.\n"
+            f"Pehli lines: {lines[:3]}\n"
             "Fix: data.csv delete karke workflow dobara chalao."
         )
+    df = pd.read_csv(io.StringIO("\n".join(lines[start:])), on_bad_lines="skip")
+    df.columns = df.columns.str.strip()
+    print(f"Header line {start + 1} par mili, {len(df)} rows padhi")
 
     # UTC -> IST, round to the hour
     ts = pd.to_datetime(df["fetched_at"], utc=True).dt.tz_convert("Asia/Kolkata")
